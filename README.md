@@ -28,11 +28,9 @@
 - [Overview](#-overview)
 - [Application Preview](#-application-preview)
 - [Key Features](#-key-features)
-- [Architecture](#-architecture)
 - [Tech Stack](#-tech-stack)
 - [Installation](#-installation)
 - [Usage](#-usage)
-- [3D Constellation Engine](#-3d-constellation-engine)
 - [License](#license)
 
 ---
@@ -41,33 +39,27 @@
 
 MNEMO goes beyond standard note-taking. It treats memories as nodes in a semantic network, using high-performance 3D rendering and advanced LLM analysis to help you see patterns in your own history.
 
-**The Workflow:**
-1. **Capture**: Input text or upload a photo.
-2. **Analyze**: Gemini 2.0 Flash categorizes the memory (Episodic, Working, or Semantic) and extracts the core emotion and summary.
-3. **Connect**: The system automatically links the new memory to existing ones based on semantic similarity.
-4. **Explore**: Fly through your memories in the **3D Constellation**, enter **Immersive Fullscreen**, or run an **Auto-Tour** to revisit your past.
-
 ---
 
 ## 💻 Application Preview
 
-### Immersive Memory Exploration
-![Immersive Mode](docs/assets/immersive.png)
+### 1. Landing Page
+![Landing Page](docs/assets/landing.png)
 
-### Visual Showcase
-<div align="center">
-  <img src="docs/assets/node_detail.png" width="45%" />
-  <img src="docs/assets/constellation_close.png" width="45%" />
-</div>
+### 2. Memory Constellation
+![Memory Constellation](docs/assets/constellation.png)
 
-### The Semantic Constellation
-![Dashboard](docs/assets/dashboard.png)
+### 3. View Each Memory
+![View Memory](docs/assets/view_memory.png)
 
-### Auto-Tour in Motion
-![Auto Tour](docs/assets/autotour.png)
+### 4. Auto Mode
+![Auto Mode](docs/assets/auto_mode.png)
 
-### Interactive Walkthrough
-![Walkthrough](docs/assets/walkthrough.webp)
+### 5. Chat & Insights
+![Chat and Insights](docs/assets/chat.png)
+
+### 6. Memory Tags & Themes
+![Memory Tags](docs/assets/tags.png)
 
 ---
 
@@ -85,25 +77,6 @@ MNEMO goes beyond standard note-taking. It treats memories as nodes in a semanti
 
 ---
 
-## 🏗️ Architecture
-
-```mermaid
-graph TD
-    User((User)) -->|Input/Photos| FE[React Frontend]
-    FE -->|API Calls| BE[FastAPI Backend]
-    BE -->|Embeddings/Analysis| AI[Google Gemini 2.0 Flash]
-    BE -->|Structured Data| DB[(SQLite)]
-    BE -->|Vector Search| VS[(ChromaDB)]
-    FE -->|3D Rendering| TJS[Three.js / Force-Graph-3D]
-    
-    subgraph "Memory Pipeline"
-        AI -->|Summary + Sentiment| BE
-        VS -->|Semantic Links| BE
-    end
-```
-
----
-
 ## 🛠️ Tech Stack
 
 | Layer | Technology |
@@ -113,7 +86,6 @@ graph TD
 | **AI / LLM** | Google Gemini 2.0 Flash (`gemini-2.0-flash`) |
 | **Database** | SQLite (Metadata), ChromaDB (Vector Store) |
 | **3D Engine** | `react-force-graph-3d` |
-| **Aesthetics** | Vanilla CSS (Glassmorphism, Neon/Biolume Theme) |
 
 ---
 
@@ -160,22 +132,11 @@ npm run dev
 
 ## 💻 Usage
 
-- **Capture**: Use the top textarea to write a thought. Click the 📷 icon to add a photo or 🎙 to speak.
-- **Constellation**: Click and drag to rotate, scroll to zoom. Hover over nodes to see summaries.
+- **Capture**: Use the top textarea to write a thought. Click the 📷 icon to add a photo.
+- **Constellation**: Click and drag to rotate, scroll to zoom.
 - **Immersive**: Click **FULLSCREEN** to fill your entire display.
-- **Auto-Tour**: Enable **▶ AUTO-TOUR** to let the AI fly you through your past.
-- **Details**: Click any node to open the full memory detail card with tags and AI analysis.
-
----
-
-## 🔬 3D Constellation Engine
-
-The constellation is more than a visual—it's a mathematical representation of your mind.
-
-- **Nodes**: Spheres represent memories. Size indicates importance; color indicates type.
-- **Edges**: Lines represent semantic connections. Thicker lines indicate stronger relationships.
-- **Labels**: High-performance canvas sprites render text that stays crisp at any zoom level.
-- **Textures**: Three.js TextureLoaders map your photos onto spheres in real-time.
+- **Auto-Tour**: Enable **▶ AUTO-TOUR** for hands-free memory watching.
+- **Chat**: Use the **CHAT** tab to get insights and connections.
 
 ---
 
