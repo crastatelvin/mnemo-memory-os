@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+google-genai
+python-dotenv
+aiosqlite
+chromadb
+pydantic
+websockets
+httpx
+python-multipart
