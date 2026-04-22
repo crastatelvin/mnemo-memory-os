@@ -54,14 +54,17 @@ MNEMO goes beyond standard note-taking. It treats memories as nodes in a semanti
 ### Immersive Memory Exploration
 ![Immersive Mode](docs/assets/immersive.png)
 
+### Visual Showcase
+<div align="center">
+  <img src="docs/assets/node_detail.png" width="45%" />
+  <img src="docs/assets/constellation_close.png" width="45%" />
+</div>
+
 ### The Semantic Constellation
 ![Dashboard](docs/assets/dashboard.png)
 
 ### Auto-Tour in Motion
 ![Auto Tour](docs/assets/autotour.png)
-
-### Detailed Memory Spheres
-![Photo Sphere](docs/assets/photo_sphere.png)
 
 ### Interactive Walkthrough
 ![Walkthrough](docs/assets/walkthrough.webp)
