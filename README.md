@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/images/mnemo-logo.png" alt="MNEMO logo" width="180"/>
+
 # 🧠 MNEMO — AI Personal Memory OS
 
 ### A 3D AI-Powered Memory Archive with Semantic Constellations & Immersive Exploration
